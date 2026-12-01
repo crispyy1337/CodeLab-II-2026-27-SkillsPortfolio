@@ -31,7 +31,7 @@ BORDER_COLOR = "#334155"
 # Load jokes from the text file
 
 def load_jokes():
-    file_path = Path(__file__).parent / "studentMarks.txt"
+    file_path = Path(__file__).parent / "randomJokes.txt"
 
     try:
         with open(file_path, "r", encoding="utf-8") as file:
